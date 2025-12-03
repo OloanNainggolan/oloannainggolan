@@ -13,9 +13,9 @@
   <h3>👨‍💻 About Me</h3>
   
   <p width="600px">
-    I am an <strong>Information Systems</strong> student at <strong><a href="https://www.del.ac.id/">Institut Teknologi Del</a></strong> and a <strong>Google Students Ambassador</strong>.
+    I am an <strong>Information Systems undergraduate</strong> at <strong><a href="https://www.del.ac.id/">Institut Teknologi Del</a></strong> and a <strong>Google Students Ambassador</strong>.
     <br/><br/>
-    My expertise lies in bridging the gap between business needs and technical solutions. I specialize in <strong>System Architecture</strong>, <strong>Data Modeling</strong>, and translating complex requirements into robust web applications using <strong>Laravel</strong>.
+    I view technology through the lens of <strong>Data & Logic</strong>. My core expertise lies in <strong>architecting digital ecosystems</strong>—transforming complex business flows into optimized technical solutions. I specialize in high-level <strong>System Architecture</strong>, strategic <strong>Data Modeling</strong>, and engineering robust, scalable applications using the <strong>Laravel</strong> framework.
   </p>
 
   <br/>
@@ -26,21 +26,21 @@
     <tr>
       <td align="center" width="160">
         <img src="https://cdn-icons-png.flaticon.com/512/10842/10842363.png" alt="System Analysis" width="60"/><br/>
-        <strong>System Analysis</strong>
+        <strong>System Architecture</strong>
       </td>
       <td align="center" width="160">
-        <img src="https://cdn-icons-png.flaticon.com/512/2920/2920323.png" alt="Data Analysis" width="60"/><br/>
-        <strong>Data & Business Process</strong>
+        <img src="https://cdn-icons-png.flaticon.com/512/2867/2867305.png" alt="Data Analytics" width="65"/><br/>
+        <strong>Data & Process Logic</strong>
       </td>
       <td align="center" width="160">
         <img src="https://cdn-icons-png.flaticon.com/512/1055/1055666.png" alt="Web Development" width="60"/><br/>
-        <strong>Web Development</strong>
+        <strong>Web Engineering</strong>
       </td>
     </tr>
     <tr>
-      <td align="center" style="font-size: 13px;">Architecture Design,<br/>UML, & Requirements</td>
-      <td align="center" style="font-size: 13px;">ERD/Database Design,<br/>BPMN & Optimization</td>
-      <td align="center" style="font-size: 13px;">Fullstack Solutions<br/>(Laravel & SQL)</td>
+      <td align="center" style="font-size: 13px;">ERD (CDM/PDM), DFD,<br/>& System Blueprint</td>
+      <td align="center" style="font-size: 13px;">BPMN Optimization,<br/>Data Flow & Stakeholder Mapping</td>
+      <td align="center" style="font-size: 13px;">Fullstack Development<br/>(Laravel MVC & SQL)</td>
     </tr>
   </table>
 
