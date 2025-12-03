@@ -1,7 +1,7 @@
 <div align="center">
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=Hi,+I'm+Oloan+Nainggolan;System+%26+Data+Analyst;Laravel+Developer+%7C+Tech+Integrator;PANDI+Scholarship+Awardee+2025" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=Hi,+I'm+Oloan+Nainggolan;System+%26+Business+Analyst;Laravel+Developer;PANDI+Scholarship+Awardee+2025" alt="Typing SVG" />
   </a>
 
   <p>
@@ -12,10 +12,12 @@
 
   <h3>👨‍💻 About Me</h3>
   
-  <p width="600px">
-    I am an <strong>Information Systems undergraduate</strong> at <strong><a href="https://www.del.ac.id/">Institut Teknologi Del</a></strong> and a <strong>Google Students Ambassador</strong>.
+  <p width="600px" align="center">
+    Hey there! 👋 I'm <strong>Oloan Nainggolan</strong>, studying <strong>Information Systems</strong> at <strong><a href="https://www.del.ac.id/">Institut Teknologi Del</a></strong>.
     <br/><br/>
-    I view technology through the lens of <strong>Data & Logic</strong>. My core expertise lies in <strong>architecting digital ecosystems</strong>—transforming complex business flows into optimized technical solutions. I specialize in high-level <strong>System Architecture</strong>, strategic <strong>Data Modeling</strong>, and engineering robust, scalable applications using the <strong>Laravel</strong> framework.
+    With a strong passion for <strong>System Analysis</strong>, <strong>Data Engineering</strong>, and <strong>Web Development</strong>, I am constantly learning and striving to create innovative and scalable solutions. As a <strong>PANDI Scholarship Awardee 2025</strong>, I'm dedicated to bridging the gap between business logic and technical implementation.
+    <br/><br/>
+    Let's collaborate and build amazing things together! 🚀
   </p>
 
   <br/>
@@ -78,6 +80,9 @@
   </a>
   <a href="https://www.instagram.com/oloaanngln/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://wa.me/6281362817992">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
 
 </div>
