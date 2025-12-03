@@ -1,14 +1,83 @@
+<div align="center">
 
-# '👋 Hi, I am Oloan Nainggolan'
-  <image src="https://i0.wp.com/windowsku.com/wp-content/uploads/2019/04/apa-itu-coding-header.jpg?resize=930%2C364&ssl=1">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=Hi,+I'm+Oloan+Nainggolan;System+%26+Data+Analyst;Laravel+Developer+%7C+Tech+Integrator;PANDI+Scholarship+Awardee+2025" alt="Typing SVG" />
+  </a>
+
+  <p>
+    <img src="https://i.pinimg.com/736x/8c/10/99/8c1099752f298716980a78f9634c2df8.jpg" width="100%" style="border-radius: 10px;" alt="Banner" />
+  </p>
+
+  <br/>
+
+  <h3>👨‍💻 About Me</h3>
   
-- 👀 I’m interested in The field of technology and the IT
-- 🌱 I’m currently learning at [IT DEL](https://www.del.ac.id/)
-- 📫 How to reach me oloanngln03@gmail.com and Telephone : +62-81362817992
-# EDUCATION :
+  <p width="600px">
+    I am an <strong>Information Systems</strong> student at <strong><a href="https://www.del.ac.id/">Institut Teknologi Del</a></strong> and a <strong>Google Students Ambassador</strong>.
+    <br/><br/>
+    My expertise lies in bridging the gap between business needs and technical solutions. I specialize in <strong>System Architecture</strong>, <strong>Data Modeling</strong>, and translating complex requirements into robust web applications using <strong>Laravel</strong>.
+  </p>
 
-1. Institut Teknologi Del | Information System | Laguboti 2023'
-2. SMAS RK Budi MUlia Pematangsiantar | MIPA | 2019-2022
+  <br/>
 
-I am an Information System student at the Del Institute of Technology with interests in website development, machine learning, and data engineering
+  <h3>🚀 Core Competencies</h3>
+  
+  <table align="center" border="0">
+    <tr>
+      <td align="center" width="160">
+        <img src="https://cdn-icons-png.flaticon.com/512/10842/10842363.png" alt="System Analysis" width="60"/><br/>
+        <strong>System Analysis</strong>
+      </td>
+      <td align="center" width="160">
+        <img src="https://cdn-icons-png.flaticon.com/512/2920/2920323.png" alt="Data Analysis" width="60"/><br/>
+        <strong>Data & Business Process</strong>
+      </td>
+      <td align="center" width="160">
+        <img src="https://cdn-icons-png.flaticon.com/512/1055/1055666.png" alt="Web Development" width="60"/><br/>
+        <strong>Web Development</strong>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" style="font-size: 13px;">Architecture Design,<br/>UML, & Requirements</td>
+      <td align="center" style="font-size: 13px;">ERD/Database Design,<br/>BPMN & Optimization</td>
+      <td align="center" style="font-size: 13px;">Fullstack Solutions<br/>(Laravel & SQL)</td>
+    </tr>
+  </table>
 
+  <br/>
+
+  <h3>🛠️ Technical Arsenal</h3>
+
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  
+  <br/>
+
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  
+  <br/>
+  
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+
+  <br/><br/>
+
+  <h3>📫 Let's Connect</h3>
+
+  <a href="mailto:oloanngln03@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/oloan-nainggolan/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/oloaanngln/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+
+</div>
